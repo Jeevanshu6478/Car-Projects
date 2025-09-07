@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>E20 Compliance Checker</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="nav">
+    <h1 class="brand-title">E20 Compliance Checker</h1>
+    <nav class="nav-links">
+      <a href="{{ url_for('index') }}">Home</a>
+      <a href="#">About</a>
+      <a href="#">Support</a>
+    </nav>
+  </header>
+
+  <main class="main">
+    <section class="hero">
+      <img src="{{ url_for('static', filename='images/banner.png') }}" alt="banner" class="banner">
+      <div class="hero-text">
+        <h2>Check if your car is <span class="accent">E20 Ready</span></h2>
+        <p>Fill in your car details below to find out instantly.</p>
+      </div>
+    </section>
+
+    <!-- 🚫 Removed Talking Car -->
+
+    <!-- Form -->
+    <section class="checker">
+      <form method="POST" action="{{ url_for('check') }}" class="card">
+        <div class="grid">
+          <div class="field">
+            <label for="name">Your Name</label>
+            <input id="name" name="name" type="text" placeholder="e.g. Jeevanshu" required>
+          </div>
+
+          <div class="field">
+            <label for="brand">Brand</label>
+            <select name="brand" id="brandSelect" required>
+              <option value="">-- Select Brand --</option>
+              {% for b in brands %}
+              <option value="{{ b }}">{{ b }}</option>
+              {% endfor %}
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="model">Model</label>
+            <select name="model" id="modelSelect" required>
+              <option value="">-- Select Model --</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="year">Year</label>
+            <select name="year" id="yearSelect" required>
+              <option value="">-- Select Year --</option>
+              {% for y in years %}
+              <option value="{{ y }}">{{ y }}</option>
+              {% endfor %}
+            </select>
+          </div>
+
+          <div class="field">
+  <label for="fuel">Fuel</label>
+  <select name="fuel" id="fuelSelect" required>
+    <option value="">-- Select Fuel --</option>
+    {% for f in fuels %}
+    <option value="{{ f }}">{{ f }}</option>
+    {% endfor %}
+  </select>
+</div>
+
+
+          <div class="field">
+            <label for="transmission">Transmission</label>
+            <select name="transmission" id="transmission" required>
+              <option value="Manual">Manual</option>
+              <option value="Automatic">Automatic</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button class="btn" type="submit">Check Compliance</button>
+          <button type="button" id="playWelcome" class="btn-outline">🔊 Play Welcome</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <script id="models-data" type="application/json">
+    {{ models_by_brand | tojson }}
+  </script>
+  <script src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Result • E20 Checker</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="nav">
+    <h1 class="brand-title">E20 Compliance Checker</h1>
+    <nav class="nav-links">
+      <a href="{{ url_for('index') }}">Home</a>
+      <a href="#">About</a>
+      <a href="#">Support</a>
+    </nav>
+  </header>
+
+<main class="main">
+
+  {% if status == "pass" %}
+  <!-- 🎉 Congrats banner -->
+  <div class="congrats-banner">
+    🎉 Congratulations! Your car is E20 Compliant 🎉
+  </div>
+  {% endif %}
+
+  <section class="hero small">
+    <img src="{{ url_for('static', filename='images/banner.png') }}" alt="banner" class="banner">
+  </section>
+
+  <!-- result shown at top -->
+<section class="result-area container">
+  <div class="card result-card {{ status }}">
+    <h2>{{ title if title else "Result" }}</h2>
+    <p class="lead">{{ message }}</p>
+
+    <div class="meta">
+      <div><strong>Submitted by:</strong> {{ name }}</div>
+      <div><strong>Brand:</strong> {{ brand }}</div>
+      <div><strong>Model:</strong> {{ model }}</div>
+      <div><strong>Year:</strong> {{ year }}</div>
+      <div><strong>Fuel:</strong> {{ fuel }}</div>
+      <div><strong>Transmission:</strong> {{ transmission }}</div>
+      <div><strong>E20 Status:</strong> {{ e20_status if e20_status else "Unknown" }}</div>
+    </div>
+
+    {% if brand_fact or brand_image %}
+<div class="fact-card">
+  {% if brand_image %}
+  <img src="{{ url_for('static', filename='images/' + brand_image) }}" alt="{{ brand }} logo">
+  {% endif %}
+  <div class="fact-text">
+    {% if brand_fact %}
+    <h4>About {{ brand }}</h4>
+    <p>{{ brand_fact }}</p>
+    {% endif %}
+    {% if highlight %}
+    <p style="color: var(--accent2); font-weight:700; margin-top:10px;">{{ highlight }}</p>
+    {% endif %}
+  </div>
+</div>
+{% endif %}
+
+{% if awareness_image %}
+<div class="awareness">
+  {% if awareness_title %}
+  <h3 class="highlight">{{ awareness_title }}</h3>
+  {% endif %}
+  <img src="{{ url_for('static', filename='images/' + awareness_image) }}" alt="Awareness for {{ brand }}">
+</div>
+{% endif %}
+
+   
+
+    <div class="actions">
+      <a class="btn" href="{{ url_for('index') }}">Check Another</a>
+      <button id="speakResult" class="btn-outline">🔊 Speak Result</button>
+    </div>
+  </div>
+</section>

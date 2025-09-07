@@ -1,0 +1,321 @@
+brand,model,year,fuel,e20 
+Maruti Suzuki,WagonR,2023,Petrol,Yes
+Maruti Suzuki,WagonR,2024,Petrol,Yes
+Maruti Suzuki,WagonR,2025,Petrol,Yes
+Maruti Suzuki,Alto K10,2023,Petrol,Yes
+Maruti Suzuki,Alto K10,2024,Petrol,Yes
+Maruti Suzuki,Alto K10,2025,Petrol,Yes
+Maruti Suzuki,Celerio,2023,Petrol,Yes
+Maruti Suzuki,Celerio,2024,Petrol,Yes
+Maruti Suzuki,Celerio,2025,Petrol,Yes
+Maruti Suzuki,Ignis,2023,Petrol,Yes
+Maruti Suzuki,Ignis,2024,Petrol,Yes
+Maruti Suzuki,Ignis,2025,Petrol,Yes
+Maruti Suzuki,S-Presso,2023,Petrol,Yes
+Maruti Suzuki,S-Presso,2024,Petrol,Yes
+Maruti Suzuki,S-Presso,2025,Petrol,Yes
+Maruti Suzuki,Swift,2023,Petrol,Yes
+Maruti Suzuki,Swift,2024,Petrol,Yes
+Maruti Suzuki,Swift,2025,Petrol,Yes
+Maruti Suzuki,Dzire,2023,Petrol,Yes
+Maruti Suzuki,Dzire,2024,Petrol,Yes
+Maruti Suzuki,Dzire,2025,Petrol,Yes
+Maruti Suzuki,Baleno,2023,Petrol,Yes
+Maruti Suzuki,Baleno,2024,Petrol,Yes
+Maruti Suzuki,Baleno,2025,Petrol,Yes
+Maruti Suzuki,Fronx,2023,Petrol,Yes
+Maruti Suzuki,Fronx,2024,Petrol,Yes
+Maruti Suzuki,Fronx,2025,Petrol,Yes
+Maruti Suzuki,Brezza,2023,Petrol,Yes
+Maruti Suzuki,Brezza,2024,Petrol,Yes
+Maruti Suzuki,Brezza,2025,Petrol,Yes
+Maruti Suzuki,Grand Vitara,2023,Petrol,Yes
+Maruti Suzuki,Grand Vitara,2023,Hybrid,Yes
+Maruti Suzuki,Grand Vitara,2024,Petrol,Yes
+Maruti Suzuki,Grand Vitara,2024,Hybrid,Yes
+Maruti Suzuki,Grand Vitara,2025,Petrol,Yes
+Maruti Suzuki,Grand Vitara,2025,Hybrid,Yes
+Maruti Suzuki,Eeco,2023,Petrol,Yes
+Maruti Suzuki,Eeco,2024,Petrol,Yes
+Maruti Suzuki,Eeco,2025,Petrol,Yes
+Maruti Suzuki,Invicto,2023,Petrol,Yes
+Maruti Suzuki,Invicto,2023,Hybrid,Yes
+Maruti Suzuki,Invicto,2024,Petrol,Yes
+Maruti Suzuki,Invicto,2024,Hybrid,Yes
+Maruti Suzuki,Invicto,2025,Petrol,Yes
+Maruti Suzuki,Invicto,2025,Hybrid,Yes
+Maruti Suzuki,Ertiga,2023,Petrol,Yes
+Maruti Suzuki,Ertiga,2024,Petrol,Yes
+Maruti Suzuki,Ertiga,2025,Petrol,Yes
+Maruti Suzuki,XL6,2023,Petrol,Yes
+Maruti Suzuki,XL6,2024,Petrol,Yes
+Maruti Suzuki,XL6,2025,Petrol,Yes
+Maruti Suzuki,Jimny,2023,Petrol,Yes
+Maruti Suzuki,Jimny,2024,Petrol,Yes
+Maruti Suzuki,Jimny,2025,Petrol,Yes
+Hyundai,Venue,2023,Petrol,Yes
+Hyundai,Venue,2024,Petrol,Yes
+Hyundai,Venue,2025,Petrol,Yes
+Hyundai,Exter,2023,Petrol,Yes
+Hyundai,Exter,2024,Petrol,Yes
+Hyundai,Exter,2025,Petrol,Yes
+Hyundai,Grand i10 Nios,2023,Petrol,Yes
+Hyundai,Grand i10 Nios,2024,Petrol,Yes
+Hyundai,Grand i10 Nios,2025,Petrol,Yes
+Hyundai,i20,2023,Petrol,Yes
+Hyundai,i20,2024,Petrol,Yes
+Hyundai,i20,2025,Petrol,Yes
+Hyundai,i20 N-Line,2023,Petrol,Yes
+Hyundai,i20 N-Line,2024,Petrol,Yes
+Hyundai,i20 N-Line,2025,Petrol,Yes
+Hyundai,Venue N-Line,2023,Petrol,Yes
+Hyundai,Venue N-Line,2024,Petrol,Yes
+Hyundai,Venue N-Line,2025,Petrol,Yes
+Hyundai,Verna ,2023,Petrol,Yes
+Hyundai,Verna ,2024,Petrol,Yes
+Hyundai,Verna ,2025,Petrol,Yes
+Hyundai,Aura,2023,Petrol,Yes
+Hyundai,Aura,2024,Petrol,Yes
+Hyundai,Aura,2025,Petrol,Yes
+Hyundai,Creta,2023,Petrol,Yes
+Hyundai,Creta,2024,Petrol,Yes
+Hyundai,Creta,2025,Petrol,Yes
+Hyundai,Alcazar,2023,Petrol,Yes
+Hyundai,Alcazar,2024,Petrol,Yes
+Hyundai,Alcazar,2025,Petrol,Yes
+Hyundai,Tucson,2023,Petrol,Yes
+Hyundai,Tucson,2024,Petrol,Yes
+Hyundai,Tucson,2025,Petrol,Yes
+Toyota,Glanza,2023,Petrol,Yes
+Toyota,Glanza,2024,Petrol,Yes
+Toyota,Glanza,2025,Petrol,Yes
+Toyota,Urban Cruisor Tysor,2023,Petrol,Yes
+Toyota,Urban Cruisor Tysor,2024,Petrol,Yes
+Toyota,Urban Cruisor Tysor,2025,Petrol,Yes
+Toyota,Urban Cruisor Hyryder,2023,Petrol,Yes
+Toyota,Urban Cruisor Hyryder,2023,Hybrid,Yes
+Toyota,Urban Cruisor Hyryder,2024,Petrol,Yes
+Toyota,Urban Cruisor Hyryder,2024,Hybrid,Yes
+Toyota,Urban Cruisor Hyryder,2025,Petrol,Yes
+Toyota,Urban Cruisor Hyryder,2025,Hybrid,Yes
+Toyota,Innova Crysta ,2023,Petrol,Yes
+Toyota,Innova Crysta ,2024,Petrol,Yes
+Toyota,Innova Crysta ,2025,Petrol,Yes
+Toyota,Innova Hycross,2023,Petrol,Yes
+Toyota,Innova Hycross,2023,Hybrid,Yes
+Toyota,Innova Hycross,2024,Hybrid,Yes
+Toyota,Innova Hycross,2025,Petrol,Yes
+Toyota,Innova Hycross,2025,Hybrid,Yes
+Toyota,Fortuner,2023,Petrol,Yes
+Toyota,Fortuner,2024,Petrol,Yes
+Toyota,Fortuner,2025,Petrol,Yes
+Toyota,Hilux,2023,Petrol,Yes
+Toyota,Hilux,2024,Petrol,Yes
+Toyota,Hilux,2025,Petrol,Yes
+Toyota,Vellfire,2023,Hybrid,Yes
+Toyota,Vellfire,2024,Hybrid,Yes
+Toyota,Vellfire,2025,Hybrid,Yes
+Toyota,Camry,2023,Hybrid,Yes
+Toyota,Camry,2024,Hybrid,Yes
+Toyota,Camry,2025,Hybrid,Yes
+Tata,Punch,2023,Petrol,Yes
+Tata,Punch,2024,Petrol,Yes
+Tata,Punch,2025,Petrol,Yes
+Tata,Altroz,2023,Petrol,Yes
+Tata,Altroz,2024,Petrol,Yes
+Tata,Altroz,2025,Petrol,Yes
+Tata,Tiago,2023,Petrol,Yes
+Tata,Tiago,2024,Petrol,Yes
+Tata,Tiago,2025,Petrol,Yes
+Tata,Tigor,2023,Petrol,Yes
+Tata,Tigor,2024,Petrol,Yes
+Tata,Tigor,2025,Petrol,Yes
+Tata,Nexon,2023,Petrol,Yes
+Tata,Nexon,2024,Petrol,Yes
+Tata,Nexon,2025,Petrol,Yes
+Tata,Curvv,2023,Petrol,Yes
+Tata,Curvv,2024,Petrol,Yes
+Tata,Curvv,2025,Petrol,Yes
+Mahindra,XUV 300,2023,Petrol,Yes
+Mahindra,XUV 300,2024,Petrol,Yes
+Mahindra,XUV 3XO,2025,Petrol,Yes
+Mahindra,XUV 700,2023,Petrol,Yes
+Mahindra,XUV 700,2024,Petrol,Yes
+Mahindra,XUV 700,2025,Petrol,Yes
+Mahindra,Thar,2023,Petrol,Yes
+Mahindra,Thar,2024,Petrol,Yes
+Mahindra,Thar,2025,Petrol,Yes
+Mahindra,Thar Roxx,2023,Petrol,Yes
+Mahindra,Thar Roxx,2024,Petrol,Yes
+Mahindra,Thar Roxx,2025,Petrol,Yes
+Mahindra,Scorpio N,2023,Petrol,Yes
+Mahindra,Scorpio N,2024,Petrol,Yes
+Mahindra,Scorpio N,2025,Petrol,Yes
+MG ,Hector,2023,Petrol,Yes
+MG ,Hector,2024,Petrol,Yes
+MG ,Hector,2025,Petrol,Yes
+MG ,Hector Plus,2023,Petrol,Yes
+MG ,Hector Plus,2024,Petrol,Yes
+MG ,Hector Plus,2025,Petrol,Yes
+MG ,Astor ,2023,Petrol,Yes
+MG ,Astor ,2024,Petrol,Yes
+MG ,Astor ,2025,Petrol,Yes
+MG ,Gloster ,2023,Petrol,Yes
+MG ,Gloster ,2024,Petrol,Yes
+MG ,Gloster ,2025,Petrol,Yes
+Skoda,Kylaq,2024,Petrol,Yes
+Skoda,Kylaq,2025,Petrol,Yes
+Skoda,Kushaq,2021,Petrol,Yes
+Skoda,Kushaq,2022,Petrol,Yes
+Skoda,Kushaq,2023,Petrol,Yes
+Skoda,Kushaq,2024,Petrol,Yes
+Skoda,Kushaq,2025,Petrol,Yes
+Skoda,Slavia,2022,Petrol,Yes
+Skoda,Slavia,2023,Petrol,Yes
+Skoda,Slavia,2024,Petrol,Yes
+Skoda,Slavia,2025,Petrol,Yes
+Skoda,Rapid,2020,Petrol,Yes
+Skoda,Rapid,2021,Petrol,Yes
+Skoda,Rapid,2022,Petrol,Yes
+Skoda,Rapid,2023,Petrol,Yes
+Skoda,Kodiaq,2020,Petrol,Yes
+Skoda,Kodiaq,2021,Petrol,Yes
+Skoda,Kodiaq,2022,Petrol,Yes
+Skoda,Kodiaq,2023,Petrol,Yes
+Skoda,Kodiaq,2024,Petrol,Yes
+Skoda,Kodiaq,2025,Petrol,Yes
+Skoda,Octavia,2020,Petrol,Yes
+Skoda,Octavia,2021,Petrol,Yes
+Skoda,Octavia,2022,Petrol,Yes
+Skoda,Octavia,2023,Petrol,Yes
+Skoda,Octavia RS,2020,Petrol,Yes
+Skoda,Octavia RS,2021,Petrol,Yes
+Skoda,Octavia RS,2022,Petrol,Yes
+Skoda,Octavia RS,2023,Petrol,Yes
+Skoda,Karoq,2020,Petrol,Yes
+Skoda,Karoq,2021,Petrol,Yes
+Skoda,Superb,2020,Petrol,Yes
+Skoda,Superb,2021,Petrol,Yes
+Skoda,Superb,2022,Petrol,Yes
+Skoda,Superb,2023,Petrol,Yes
+Skoda,Superb,2024,Petrol,Yes
+Skoda,Superb,2025,Petrol,Yes
+Volkswagen ,Taigun ,2023,Petrol,Yes
+Volkswagen ,Taigun ,2024,Petrol,Yes
+Volkswagen ,Taigun ,2025,Petrol,Yes
+Volkswagen ,Slavia,2023,Petrol,Yes
+Volkswagen ,Slavia,2024,Petrol,Yes
+Volkswagen ,Slavia,2025,Petrol,Yes
+Volkswagen ,Tiguan ,2023,Petrol,Yes
+Volkswagen ,Tiguan ,2024,Petrol,Yes
+Volkswagen ,Tiguan ,2025,Petrol,Yes
+Volkswagen ,Golf GTI,2025,Petrol,Yes
+Kia,Seltos ,2023,Petrol,Yes
+Kia,Seltos ,2024,Petrol,Yes
+Kia,Seltos ,2025,Petrol,Yes
+Kia,Sonet,2023,Petrol,Yes
+Kia,Sonet,2024,Petrol,Yes
+Kia,Sonet,2025,Petrol,Yes
+Kia,Carens,2023,Petrol,Yes
+Kia,Carens,2024,Petrol,Yes
+Kia,Carens,2025,Petrol,Yes
+Kia,Carens Clavis,2025,Petrol,Yes
+Kia,Syros,2025,Petrol,Yes
+Honda,City,2009,Petrol,Yes
+Honda,City,2010,Petrol,Yes
+Honda,City,2011,Petrol,Yes
+Honda,City,2012,Petrol,Yes
+Honda,City,2013,Petrol,Yes
+Honda,City,2014,Petrol,Yes
+Honda,City,2015,Petrol,Yes
+Honda,City,2016,Petrol,Yes
+Honda,City,2017,Petrol,Yes
+Honda,City,2018,Petrol,Yes
+Honda,City,2019,Petrol,Yes
+Honda,City,2020,Petrol,Yes
+Honda,City,2021,Petrol,Yes
+Honda,City,2022,Petrol,Yes
+Honda,City,2023,Petrol,Yes
+Honda,City,2024,Petrol,Yes
+Honda,City,2025,Petrol,Yes
+Honda,Amaze,2013,Petrol,Yes
+Honda,Amaze,2014,Petrol,Yes
+Honda,Amaze,2015,Petrol,Yes
+Honda,Amaze,2016,Petrol,Yes
+Honda,Amaze,2017,Petrol,Yes
+Honda,Amaze,2018,Petrol,Yes
+Honda,Amaze,2019,Petrol,Yes
+Honda,Amaze,2020,Petrol,Yes
+Honda,Amaze,2021,Petrol,Yes
+Honda,Amaze,2022,Petrol,Yes
+Honda,Amaze,2023,Petrol,Yes
+Honda,Amaze,2024,Petrol,Yes
+Honda,Amaze,2025,Petrol,Yes
+Honda,City Hybrid,2022,Hybrid,Yes
+Honda,City Hybrid,2023,Hybrid,Yes
+Honda,City Hybrid,2024,Hybrid,Yes
+Honda,City Hybrid,2025,Hybrid,Yes
+Honda,Jazz,2009,Petrol,Yes
+Honda,Jazz,2010,Petrol,Yes
+Honda,Jazz,2011,Petrol,Yes
+Honda,Jazz,2012,Petrol,Yes
+Honda,Jazz,2013,Petrol,Yes
+Honda,Jazz,2014,Petrol,Yes
+Honda,Jazz,2015,Petrol,Yes
+Honda,Jazz,2016,Petrol,Yes
+Honda,Jazz,2017,Petrol,Yes
+Honda,Jazz,2018,Petrol,Yes
+Honda,Jazz,2019,Petrol,Yes
+Honda,Jazz,2020,Petrol,Yes
+Honda,Jazz,2021,Petrol,Yes
+Honda,Jazz,2022,Petrol,Yes
+Honda,Jazz,2023,Petrol,Yes
+Honda,WRV,2017,Petrol,Yes
+Honda,WRV,2018,Petrol,Yes
+Honda,WRV,2019,Petrol,Yes
+Honda,WRV,2020,Petrol,Yes
+Honda,WRV,2021,Petrol,Yes
+Honda,WRV,2022,Petrol,Yes
+Honda,WRV,2023,Petrol,Yes
+Honda,Brio,2011,Petrol,Yes
+Honda,Brio,2012,Petrol,Yes
+Honda,Brio,2013,Petrol,Yes
+Honda,Brio,2014,Petrol,Yes
+Honda,Brio,2015,Petrol,Yes
+Honda,Brio,2016,Petrol,Yes
+Honda,Brio,2017,Petrol,Yes
+Honda,Brio,2018,Petrol,Yes
+Honda,Brio,2019,Petrol,Yes
+Honda,Mobilio,2014,Petrol,Yes
+Honda,Mobilio,2015,Petrol,Yes
+Honda,Mobilio,2016,Petrol,Yes
+Honda,Mobilio,2017,Petrol,Yes
+Honda,Civic ,2009,Petrol,Yes
+Honda,Civic ,2010,Petrol,Yes
+Honda,Civic ,2011,Petrol,Yes
+Honda,Civic ,2012,Petrol,Yes
+Honda,Civic ,2013,Petrol,Yes
+Honda,Civic ,2019,Petrol,Yes
+Honda,Civic ,2020,Petrol,Yes
+Honda,Accord,2009,Petrol,Yes
+Honda,Accord,2010,Petrol,Yes
+Honda,Accord,2011,Petrol,Yes
+Honda,Accord,2012,Petrol,Yes
+Honda,Accord,2013,Petrol,Yes
+Honda,Accord,2016,Hybrid,Yes
+Honda,Accord,2017,Hybrid,Yes
+Honda,Accord,2018,Hybrid,Yes
+Honda,Accord,2019,Hybrid,Yes
+Honda,Accord,2020,Hybrid,Yes
+Honda,CRV,2009,Petrol,Yes
+Honda,CRV,2010,Petrol,Yes
+Honda,CRV,2011,Petrol,Yes
+Honda,CRV,2012,Petrol,Yes
+Honda,CRV,2013,Petrol,Yes
+Honda,CRV,2014,Petrol,Yes
+Honda,CRV,2015,Petrol,Yes
+Honda,CRV,2016,Petrol,Yes
+Honda,CRV,2017,Petrol,Yes
+Honda,CRV,2018,Petrol,Yes
+Honda,CRV,2019,Petrol,Yes
+Honda,CRV,2020,Petrol,Yes
